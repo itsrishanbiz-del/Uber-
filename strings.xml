@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UberEats KM Meter</string>
+    <string name="accessibility_description">Reads UberEats order popup to calculate LKR per km automatically</string>
+</resources>
